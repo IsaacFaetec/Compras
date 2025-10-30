@@ -1,0 +1,183 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f9f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #ffa033;
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+main {
+    padding: 30px;
+    max-width: 800px;
+    margin: auto;
+}
+h2 {
+    color: #285ba7;
+    }
+ul {
+    list-style-type: none;
+    padding: 0;
+    }
+li {
+    background-color: #ffa03356;
+    margin: 10px 0;
+    padding: 15px;
+    border-left: 5px solid #ffa033;
+    border-radius: 5px;
+    transition: transform 0.2s;
+}
+li:hover {
+    transform: translateX(5px);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+code {
+    color: white;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: monospace;
+}
+.get{
+    background-color: rgb(0, 218, 0);
+}
+.post{
+    background-color:rgb(76, 133, 255) ;
+}
+.put{
+    background-color: yellow;
+    color: black;
+}
+.delete{
+    background-color: red;
+}
+h1{
+    text-align: center;
+
+}
+
+summary{
+    list-style-type: "";
+    background-color: #ffa03356;
+    margin: 10px 0;
+    padding: 15px;
+    border-left: 5px solid #ffa033;
+    border-radius: 5px;
+    transition: transform 0.2s;
+}
+
+.pget{
+    margin: 10px 0;
+    padding: 15px;
+    border-left: 5px solid rgba(0, 218, 0, 0.685);
+    background-color: rgba(0, 218, 0, 0.342);
+}
+.ppost{
+    margin: 10px 0;
+    padding: 15px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-left: 5px solid #33cfff;
+    color: white;
+    background-color: #33cfffa1;
+    display: flex;
+}
+
+.pgetalone{
+    margin: 10px 0;
+    padding: 15px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-left: 5px solid rgba(0, 218, 0, 0.685);
+    color: white;
+    background-color: rgba(0, 218, 0, 0.342);
+    display: flex;
+}
+.pdel{
+    margin: 10px 0;
+    padding: 15px;
+    border-left: 5px solid red;
+    color: white;
+    background-color: rgba(255, 0, 0, 0.658);
+    display: flex;
+}
+
+pre{
+    display: flex;
+    text-align: left;
+    justify-content: center;
+
+    border-left: 5px solid #ffa033;
+    background-color: #ffa03356;
+    border-end-end-radius: 10px;
+    border-bottom-left-radius: 10px;
+    padding: 0px;
+    margin: 0px;
+    
+}
+pre p{
+    border-left: 5px solid #33cfff;
+    color: white;
+    background-color: black;
+    display: flex;
+    border-radius: 10px;
+}
+
+
+
+/* transições */
+.divsuave summary{
+    cursor: pointer;
+    
+}
+.detasuave .divsuave{
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.09s ease-in-out;
+}
+
+.detasuave[open] .divsuave{
+    max-height: 200px;
+}
+
+.detasuave{
+    transition: transform 0.2s;
+}
+.item{
+    cursor: pointer;
+    transition: .35s;
+}
+ul p :hover > :not(:hover){
+    opacity: .4;
+    transform: scale(0.9);
+}
+
+.detasuave:hover{
+     transform: translateX(5px);
+}
+
+.detasuave[open]:hover{
+    transform: scale(1.1);
+    transition: 1.2s;
+}
+
+.clientes{
+    display: absolute;
+}
+
+.clisuma{
+    list-style-type: "";
+    background-color: #7e7e7e1f;
+    margin: 10px 0;
+    padding: 15px;
+    border-left: 5px solid #636363;
+    border-radius: 5px;
+    transition: transform 0.2s;
+    width: 130px;
+}
